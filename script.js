@@ -19,7 +19,7 @@ const responses = [
     reply: "Great headspace to be in — tackle your hardest task first while your focus is fresh." }
 ];
 
-const fallback = "I hear you. Whatever you're feeling right now is valid — take a moment, breathe, and be kind to yourself.";
+const fallback = "Whatever you're feeling right now is valid. Take a deep breath and be kind to yourself today.";
 
 const input = document.getElementById("moodInput");
 const button = document.getElementById("askBtn");
